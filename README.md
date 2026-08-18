@@ -1,3 +1,5 @@
+
+
 # konva-devtool
 A development and debugging tool for [Konva](https://github.com/konvajs/konva).
 
@@ -9,6 +11,8 @@ You can load the devtools directory as an unpacked extension.
 ```js
 git clone git@github.com:yinguangyao/konva-devtool.git
 ```
+
+Before loading the extension, run `npm install && npm run build` in the cloned project directory.
 
 2. At the top right, click More Tools.
 3. On the right, click Extensions.
